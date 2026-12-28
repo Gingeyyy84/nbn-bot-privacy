@@ -23,7 +23,7 @@
 <p>This policy covers the custom helper bot (&ldquo;the bot&rdquo;) run by Nathan But Net / Gingeyyy for the Nathan But Net Squad Discord server. The bot is private: only its owner can add it to a server. To contact us, ask a question, see or delete what is held about you, or appeal a moderation action, use the private form: <a href="https://docs.google.com/forms/d/e/1FAIpQLScb1wsBmP6Fdv_yz5AP7bJVmqMXlTNLYkaowtjFIslh05lpyQ/viewform">contact and appeals form</a>. You do not need to sign in.</p>
 
 <h2>2. What the bot does today</h2>
-<p>Once a month it counts server activity (messages per channel and per day, and how many different people posted) so the server can be improved. Nothing else the bot does involves member data. The bot is not an AI.</p>
+<p>Once a month it counts server activity (messages per channel and per day, and how many different people posted) so the server can be improved. The bot also announces new long-form YouTube videos in the server and celebrates subscriber and view milestones for the Nathan But Net channel, using only public YouTube information (see &ldquo;YouTube data&rdquo; below). The bot is not an AI.</p>
 <p>Separately, the server uses <strong>Discord&rsquo;s built-in AutoMod</strong>, which the owner switched on. That is a Discord feature, not something the bot runs. It blocks spam, scam links, abusive terms and mention floods. When it acts, Discord posts an alert in a <strong>private staff-only channel</strong>. That alert shows the <strong>flagged message text and the account</strong> that sent it. There is no general logging of messages.</p>
 
 <h2>3. What data is handled</h2>
@@ -41,6 +41,13 @@
 <li><strong>A report contains</strong> totals by channel and month, and totals by server and day (messages from people, number of people who posted, bot messages), plus channel names and IDs and the approximate member count. It contains no usernames, message text or account IDs.</li>
 <li><strong>Small channels:</strong> a channel where only 1 to 4 different people posted in the month has its counts hidden and folded into one combined row, which is itself shown only if at least 5 different people posted across those channels. This reduces the chance of singling anyone out. It is not a promise that no one could ever be inferred, for example by combining it with public information.</li>
 <li>Channels the bot cannot read are labelled &ldquo;inaccessible&rdquo; rather than counted as zero.</li>
+</ul>
+<h3>YouTube data</h3>
+<ul>
+<li>The bot uses <strong>YouTube API Services</strong> to read public information about the Nathan But Net channel and its public videos: video titles, public view counts, public video lengths and the channel&rsquo;s public subscriber and view totals. It uses only a public API key. It does not use any YouTube account, sign-in or private analytics, and it collects nothing about viewers or subscribers.</li>
+<li>That information is used only to post new-video and milestone announcements in the server.</li>
+<li>The latest counts and public titles are kept on the owner&rsquo;s computer and are deleted if they are not refreshed within 30 days. A small record of which milestones were already announced is kept so the same one is never announced twice.</li>
+<li>By using this bot&rsquo;s features you agree to be bound by the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a>. Google&rsquo;s handling of data is described in the <a href="http://www.google.com/policies/privacy">Google Privacy Policy</a>.</li>
 </ul>
 <h3>The contact and appeals form</h3>
 <ul>
@@ -63,6 +70,7 @@
 <tr><td>Monthly reports (totals only)</td><td>24 months, in Drive and in any local copies</td><td>A weekly automatic cleanup on the owner&rsquo;s computer deletes reports older than 24 months. Google Drive keeps deleted files in its trash for up to 30 days</td></tr>
 <tr><td>Account IDs used for counting</td><td>Not kept (memory only)</td><td>Not applicable</td></tr>
 <tr><td>AutoMod alerts in the private staff channel</td><td>About 90 days</td><td>A weekly automatic cleanup deletes alerts older than 90 days (so an alert can last a few days longer)</td></tr>
+<tr><td>Public YouTube figures for announcements (latest counts, titles)</td><td>Refreshed daily; deleted if not refreshed within 30 days</td><td>Automatic on the owner&rsquo;s computer</td></tr>
 <tr><td>Contact and appeals form responses, including the optional email</td><td>Until the request is closed, then deleted within 12 months</td><td>Deleted by the owner</td></tr>
 </tbody>
 </table>
